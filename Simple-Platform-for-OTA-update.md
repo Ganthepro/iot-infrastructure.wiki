@@ -1,7 +1,7 @@
-![devops engineer test](https://github.com/user-attachments/assets/04718d3e-68ad-491c-a7ad-20bcfb3e3fa5)
+![devops engineer test (2)](https://github.com/user-attachments/assets/f36dc737-aaaf-4b91-961c-8928f0673218)
 Functional Architecture
 
-![Untitled diagram-2025-03-03-180918](https://github.com/user-attachments/assets/af6e39e6-3173-4762-aa7d-81345bd93302)
+![Untitled diagram-2025-03-05-052502](https://github.com/user-attachments/assets/b29c36d7-f4ef-4fb0-b909-da94617551dc)
 Software Architecture
 
 ## **On-premise IoT Infrastructure**
@@ -81,7 +81,6 @@ docker compose up --build -d
         [https://github.com/Ganthepro/iot-infrastructure/blob/main/Jenkinsfile](https://github.com/Ganthepro/iot-infrastructure/blob/main/Jenkinsfile)  
         
         ![{0663321C-D709-44B2-AC38-2FA76FDAB54F}](https://github.com/user-attachments/assets/2694654c-ac45-49ef-b1bd-065c07d5d408)
-    
         Jenkins CI Pipeline
         
     - Trigger deployment updates
@@ -114,10 +113,9 @@ docker compose up --build -d
         
     - Create deployment & configuration manifests for IoT Edge modules
         
-        
-        
-        IoT Deployment Platform (Web Application)
         ![{9DB94393-A252-4FAA-9E0D-D843246AC523}](https://github.com/user-attachments/assets/fd6e7cc7-53df-4c0d-aad4-cfa909781c28)
+        IoT Deployment Platform (Web Application)
+
         Create configuration manifest in the Web App.
            
         ![{13850D9F-84E0-4DEF-9E61-C9AAF42BB372}](https://github.com/user-attachments/assets/1c6b58a0-b955-49ff-8dc3-627ea3177b34)
@@ -153,7 +151,6 @@ docker compose up --build -d
         Display available software versions that haven't been deployed yet.
         
         ![{A8833F09-4E8A-4188-B0A6-CDA0BF6C24EF}](https://github.com/user-attachments/assets/81714991-51ed-4a8c-add7-0ee61cffe86a)
-
         configuration page
         
 - **Deployment Command**
@@ -165,11 +162,9 @@ docker compose up --build -d
 - **Database and Deployment's Event Logs**
     
     ![{15D7957C-8CAC-4CF1-A33E-C4B8A45C5FEA}](https://github.com/user-attachments/assets/30639339-5222-45b5-b39a-11cf0224441d)
-    
     ER Diagram
     
-    ![{FB4A8AC3-FE22-4042-B684-0E47808EF835}](https://github.com/user-attachments/assets/4613266a-811a-4316-8b2e-d178b59568fd)
-    
+    ![{FB4A8AC3-FE22-4042-B684-0E47808EF835}](https://github.com/user-attachments/assets/4613266a-811a-4316-8b2e-d178b59568fd)    
     Logical Data Modeling
     
     - Maintain a record of service versions currently deployed across different sites
