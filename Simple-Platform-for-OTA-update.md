@@ -1,5 +1,3 @@
-# Simple Platform for OTA update
-
 ![devops engineer test](https://github.com/user-attachments/assets/04718d3e-68ad-491c-a7ad-20bcfb3e3fa5)
 Functional Architecture
 
