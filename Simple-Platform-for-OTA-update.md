@@ -1,4 +1,4 @@
-![devops engineer test (2)](https://github.com/user-attachments/assets/f36dc737-aaaf-4b91-961c-8928f0673218)
+![devops engineer test](https://github.com/user-attachments/assets/bce50511-3882-4894-8c92-c12edc624fef)
 Functional Architecture
 
 ![Untitled diagram-2025-03-05-052502](https://github.com/user-attachments/assets/b29c36d7-f4ef-4fb0-b909-da94617551dc)
@@ -18,7 +18,7 @@ Software Architecture
     - **datapoint (TEXT):** Type of measurement (e.g., temperature, humidity)
     - **value (TEXT):** Measured value (use TEXT type because some value is string)
     
-    ![{B4A273FF-EC17-4543-84A2-AD98AD1E3639}](https://github.com/user-attachments/assets/99a5b862-0554-42a8-b325-d93b9348b101)
+    ![{69D6476F-10BD-44B3-AFB3-056BC3656624}](https://github.com/user-attachments/assets/5a20705d-5b83-4cb0-a8d8-33cb7b495127)
     Simple Data
     
 - **API (Add-on):** A FastAPI web application for querying data from an SQL database.
@@ -27,7 +27,6 @@ Software Architecture
     API Swagger
     
 
----
 
 ## Docker-Compose Deployment
 
@@ -63,7 +62,6 @@ docker compose up --build -d
             [https://github.com/Ganthepro/iot-deployment-platform-api/blob/main/docker-compose.yaml](https://github.com/Ganthepro/iot-deployment-platform-api/blob/main/docker-compose.yaml)
             
 
----
 
 ## Cloud-to-Device Deployment Pipeline through Azure IoT Edge
 
@@ -132,7 +130,6 @@ docker compose up --build -d
         Deployment Logging and Tracking with `Success/Failure` status
         
         ![{BE0DEA01-4082-4148-B634-E6215AA16B5E}](https://github.com/user-attachments/assets/f52653c1-b50d-4ba9-bbce-a4f2fd916847)
----
 
 ## Centralized Deployment Platform
 
@@ -179,7 +176,6 @@ docker compose up --build -d
         ![{395CF33E-43AD-4FCE-B9A6-6A3E7FCF0F6F}](https://github.com/user-attachments/assets/a6673d09-1463-470b-90be-8eb0d25afb6d)
         deployment page
 
----
 
 ## Sequence Diagram
 
@@ -195,7 +191,6 @@ docker compose up --build -d
 
     ![mermaid-diagram-2025-03-04-103716](https://github.com/user-attachments/assets/f3aac736-a190-4076-b0e4-cff1f9afbb5e)
 
----
 
 ## Source Code
 
