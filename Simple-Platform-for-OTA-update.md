@@ -205,3 +205,7 @@ docker compose up --build -d
 - **IoT Deployment Platform (Backend)**
     
     [https://github.com/Ganthepro/iot-deployment-platform-api](https://github.com/Ganthepro/iot-deployment-platform-api)
+
+## Demo
+- [Deployment Management](https://www.youtube.com/watch?v=14wgn2xg09Q)
+- [Trigger deployment updates](https://www.youtube.com/watch?v=81F_xpb4mho)
