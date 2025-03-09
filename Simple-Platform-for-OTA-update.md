@@ -1,9 +1,3 @@
-![devops engineer test](https://github.com/user-attachments/assets/bce50511-3882-4894-8c92-c12edc624fef)
-Functional Architecture
-
-![Untitled diagram-2025-03-05-052502](https://github.com/user-attachments/assets/b29c36d7-f4ef-4fb0-b909-da94617551dc)
-Software Architecture
-
 ## **On-premise IoT Infrastructure**
 
 ![{B4A273FF-EC17-4543-84A2-AD98AD1E3639}](https://github.com/user-attachments/assets/af32bdbb-2a11-4b2a-b6f3-22e458b79fd0)
@@ -191,6 +185,13 @@ docker compose up --build -d
 
     ![mermaid-diagram-2025-03-04-103716](https://github.com/user-attachments/assets/f3aac736-a190-4076-b0e4-cff1f9afbb5e)
 
+## System Architecture
+
+![devops engineer test](https://github.com/user-attachments/assets/bce50511-3882-4894-8c92-c12edc624fef)
+Functional Architecture
+
+![Untitled diagram-2025-03-05-052502](https://github.com/user-attachments/assets/b29c36d7-f4ef-4fb0-b909-da94617551dc)
+Software Architecture
 
 ## Source Code
 
