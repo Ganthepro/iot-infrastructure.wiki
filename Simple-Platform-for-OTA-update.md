@@ -209,6 +209,10 @@ Software Architecture
     
     [https://github.com/Ganthepro/iot-deployment-platform-api](https://github.com/Ganthepro/iot-deployment-platform-api)
 
+- **OTA Deployment (Azure Functions)**
+    
+    [https://github.com/Ganthepro/ota-deployment](https://github.com/Ganthepro/ota-deployment)
+
 ## Demo
 - [Deployment Management](https://www.youtube.com/watch?v=14wgn2xg09Q)
 - [Trigger deployment updates](https://www.youtube.com/watch?v=81F_xpb4mho)
