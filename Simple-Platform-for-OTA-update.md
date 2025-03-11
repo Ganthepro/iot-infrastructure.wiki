@@ -152,10 +152,12 @@ docker compose up --build -d
         
 - **Database and Deployment's Event Logs**
     
-    ![{15D7957C-8CAC-4CF1-A33E-C4B8A45C5FEA}](https://github.com/user-attachments/assets/30639339-5222-45b5-b39a-11cf0224441d)
+    ![mermaid-diagram-2025-03-11-124452](https://github.com/user-attachments/assets/81a16594-8c88-447b-847b-19a8d9bb3a2e)
+    
     ER Diagram
     
-    ![{FB4A8AC3-FE22-4042-B684-0E47808EF835}](https://github.com/user-attachments/assets/4613266a-811a-4316-8b2e-d178b59568fd)    
+    ![mermaid-diagram-2025-03-11-124523](https://github.com/user-attachments/assets/882d83ba-4bb8-44ae-b215-9cc7a12b075f)
+    
     Logical Data Modeling
     
     - Maintain a record of service versions currently deployed across different sites
@@ -167,7 +169,7 @@ docker compose up --build -d
       
     - Track and store deployment logs with success/failure status information
               
-        ![{395CF33E-43AD-4FCE-B9A6-6A3E7FCF0F6F}](https://github.com/user-attachments/assets/a6673d09-1463-470b-90be-8eb0d25afb6d)
+        ![{65305215-A8D1-4BBE-8D7A-AD3B9E65B854}](https://github.com/user-attachments/assets/966d99d5-9ec8-4b3b-9e57-ad86b386995b)
         deployment page
 
 
